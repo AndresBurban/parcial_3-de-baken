@@ -73,7 +73,7 @@ DB_PORT=3306
 DB_USERNAME=root
 DB_PASSWORD=
 DB_NAME=parcial_db
-DB_SYNC=true
+DB_SYNC=false
 DB_LOGGING=false
 
 # Autenticación JWT
