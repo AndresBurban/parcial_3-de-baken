@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Parcial 3 - API RESTful con NestJS, TypeORM (MySQL), JWT y Swagger
 
 Proyecto base para el **Parcial 3 de Programación Backend**, desarrollado con **NestJS**, **TypeORM** conectado a **MySQL** mediante `ConfigService`, validación de DTOs con `class-validator`, autenticación y autorización con **JWT** (`Passport`), y documentación interactiva con **Swagger**.
@@ -154,3 +155,6 @@ Para completar este parcial debes realizar los siguientes dos puntos:
      - `GET /api/productos/mis-productos`: Listar los productos creados por el usuario autenticado usando `@CurrentUser()` (protegido con JWT y `@Roles(Rol.USER, Rol.ADMIN)`).
      - `PATCH /api/categorias/:id/estado`: Activar o desactivar una categoría (protegido con JWT y autorizado únicamente para rol `ADMIN`).
      - `GET /api/usuarios/estadisticas`: Obtener estadísticas generales de usuarios y productos registrados (protegido con JWT y autorizado únicamente para rol `ADMIN`).
+=======
+# parcial_3-de-baken
+>>>>>>> 0854b7e2b04ef34b7eebb22cde51ed3d7ee1b87c
